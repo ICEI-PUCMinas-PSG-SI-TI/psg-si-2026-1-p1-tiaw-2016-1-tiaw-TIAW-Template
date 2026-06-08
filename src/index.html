@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TravelSync</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">Travel<span>Sync</span></div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Destinos</a>
+      <a href="#">Viagens</a>
+      <a href="#">Contato</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="nav-icon" aria-label="Perfil">
+        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#">Home</a>
+    <a href="#">Destinos</a>
+    <a href="#">Viagens</a>
+    <a href="#">Contato</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Descubra o mundo</p>
+    <h1 class="hero-title">Encontre eventos<br>& destinos incríveis</h1>
+    <p class="hero-sub">Pesquise por nome, categoria ou localização</p>
+    <div class="search-box">
+      <svg class="search-icon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="searchInput" placeholder="Digite o nome do evento ou destino..." autocomplete="off">
+      <div class="search-suggestions" id="searchSuggestions"></div>
+      <button class="btn-search" id="btnSearch">Buscar</button>
+    </div>
+  </div>
+</section>
+
+<section class="filters-section">
+  <div class="container">
+    <div class="filters-grid">
+      <div class="filter-block" id="filterCategoria">
+        <label>Categoria</label>
+        <div class="filter-select" id="catSelect">
+          <span id="catLabel">Todas as categorias</span>
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+        <div class="dropdown" id="catDropdown">
+          <div class="dropdown-item" data-value="">Todas as categorias</div>
+          <div class="dropdown-item" data-value="Natureza">Natureza</div>
+          <div class="dropdown-item" data-value="Cultura">Cultura</div>
+          <div class="dropdown-item" data-value="Workshop">Workshop</div>
+          <div class="dropdown-item" data-value="Praia">Praia</div>
+          <div class="dropdown-item" data-value="Cidade">Cidade</div>
+        </div>
+      </div>
+      <div class="filter-block" id="filterCidade">
+        <label>Cidade</label>
+        <div class="filter-select" id="cidSelect">
+          <span id="cidLabel">Todas as cidades</span>
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+        <div class="dropdown" id="cidDropdown">
+          <div class="dropdown-item" data-value="">Todas as cidades</div>
+          <div class="dropdown-item" data-value="Belo Horizonte - MG">Belo Horizonte - MG</div>
+          <div class="dropdown-item" data-value="Fernando de Noronha - PE">Fernando de Noronha - PE</div>
+          <div class="dropdown-item" data-value="Salvador - BA">Salvador - BA</div>
+          <div class="dropdown-item" data-value="Chapada Diamantina - BA">Chapada Diamantina - BA</div>
+          <div class="dropdown-item" data-value="Florianópolis - SC">Florianópolis - SC</div>
+        </div>
+      </div>
+      <div class="filter-block">
+        <label>Data</label>
+        <div class="filter-select date-filter">
+          <input type="date" id="dateFilter" placeholder="Selecione uma data">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="events-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Eventos em destaque</h2>
+      <span class="results-count" id="resultsCount">6 resultados</span>
+    </div>
+    <div class="cards-grid" id="cardsGrid">
+
+      <div class="card" data-name="Cachoeira do Paraíso" data-categoria="Natureza" data-cidade="Chapada Diamantina - BA" data-data="2026-06-10">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Cachoeira do Paraíso" loading="lazy">
+          <span class="card-badge">Natureza</span>
+        </div>
+        <div class="card-body">
+          <h3>Cachoeira do Paraíso</h3>
+          <div class="card-meta">
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>Chapada Diamantina - BA</span>
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>10/06/2026</span>
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>08:00</span>
+          </div>
+          <p class="card-desc">Uma trilha incrível até uma das cachoeiras mais belas do Brasil, cercada de natureza exuberante.</p>
+          <button class="btn-detalhes">Ver detalhes</button>
+        </div>
+      </div>
+
+      <div class="card" data-name="Fernando de Noronha" data-categoria="Praia" data-cidade="Fernando de Noronha - PE" data-data="2026-07-15">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80" alt="Fernando de Noronha" loading="lazy">
+          <span class="card-badge">Praia</span>
+        </div>
+        <div class="card-body">
+          <h3>Fernando de Noronha</h3>
+          <div class="card-meta">
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>Fernando de Noronha - PE</span>
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>15/07/2026</span>
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>06:30</span>
+          </div>
+          <p class="card-desc">O paraíso brasileiro com águas cristalinas, mergulhos inesquecíveis e pôr do sol deslumbrante.</p>
+          <button class="btn-detalhes">Ver detalhes</button>
+        </div>
+      </div>
+
+      <div class="card" data-name="Salvador Histórico" data-categoria="Cultura" data-cidade="Salvador - BA" data-data="2026-06-25">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1580130775562-0ef92da028de?w=600&q=80" alt="Salvador" loading="lazy">
+          <span class="card-badge">Cultura</span>
+        </div>
+        <div class="card-body">
+          <h3>Salvador Histórico</h3>
+          <div class="card-meta">
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>Salvador - BA</span>
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>25/06/2026</span>
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>09:00</span>
+          </div>
+          <p class="card-desc">Tour pelo Pelourinho, o centro histórico mais vibrante do Brasil com arquitetura colonial única.</p>
+          <button class="btn-detalhes">Ver detalhes</button>
+        </div>
+      </div>
+
+      <div class="card" data-name="Workshop de HTML e CSS" data-categoria="Workshop" data-cidade="Belo Horizonte - MG" data-data="2026-05-20">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&q=80" alt="Workshop HTML CSS" loading="lazy">
+          <span class="card-badge">Workshop</span>
+        </div>
+        <div class="card-body">
+          <h3>Workshop de HTML e CSS</h3>
+          <div class="card-meta">
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>Belo Horizonte - MG</span>
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>20/05/2026</span>
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14:00</span>
+          </div>
+          <p class="card-desc">Aprenda HTML e CSS do zero de forma prática e divertida com instrutores experientes.</p>
+          <button class="btn-detalhes">Ver detalhes</button>
+        </div>
+      </div>
+
+      <div class="card" data-name="Praias de Florianópolis" data-categoria="Praia" data-cidade="Florianópolis - SC" data-data="2026-08-05">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&q=80" alt="Florianópolis" loading="lazy">
+          <span class="card-badge">Praia</span>
+        </div>
+        <div class="card-body">
+          <h3>Praias de Florianópolis</h3>
+          <div class="card-meta">
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>Florianópolis - SC</span>
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>05/08/2026</span>
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>07:00</span>
+          </div>
+          <p class="card-desc">Explore as mais de 40 praias da Ilha da Magia, cada uma com um charme e atmosfera únicos.</p>
+          <button class="btn-detalhes">Ver detalhes</button>
+        </div>
+      </div>
+
+      <div class="card" data-name="Festival Cultural BH" data-categoria="Cultura" data-cidade="Belo Horizonte - MG" data-data="2026-09-12">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&q=80" alt="Festival BH" loading="lazy">
+          <span class="card-badge">Cultura</span>
+        </div>
+        <div class="card-body">
+          <h3>Festival Cultural BH</h3>
+          <div class="card-meta">
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>Belo Horizonte - MG</span>
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>12/09/2026</span>
+            <span><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>18:00</span>
+          </div>
+          <p class="card-desc">O maior festival de arte, música e gastronomia da capital mineira. Não perca essa experiência!</p>
+          <button class="btn-detalhes">Ver detalhes</button>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="no-results" id="noResults" style="display:none;">
+      <svg width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <p>Nenhum resultado encontrado.</p>
+    </div>
+
+    <div class="load-more-wrap">
+      <button class="btn-load-more" id="btnLoadMore">Ver mais eventos</button>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">Travel<span>Sync</span></div>
+    <p class="footer-tagline">Descubra. Explore. Conecte-se.</p>
+    <div class="social-icons">
+      <a href="#" aria-label="Facebook">
+        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+      <a href="#" aria-label="Instagram">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      </a>
+      <a href="#" aria-label="Twitter">
+        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+      </a>
+    </div>
+    <p class="footer-copy">© 2026 — Todos os direitos reservados</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
