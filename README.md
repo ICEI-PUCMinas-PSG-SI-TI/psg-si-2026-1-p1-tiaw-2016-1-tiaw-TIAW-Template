@@ -3,17 +3,18 @@
 
 Trabalho Interdisciplinar - Aplicacões Web
 
-`CURSO`
+`CURSO` Sistema de Informação e ADS
 
-`SEMESTRE`
+`SEMESTRE` Primeiro Semestre
 
 ## Participantes
 
 Os membros do grupo são: 
-- Fulano da Silva
-- Ciclano Albuquerque
-
-> Inclua a lista dos membros da equipe com seus nomes completos.
+- Izhak Madeira De Sena
+- Giovanna Luisa Quintao de Freitas
+- Luiz Henrique Macedo
+- João Pedro Sousa Costa
+- Rafael Queiroz Vilaça
 
 # Estrutura do Projeto
 

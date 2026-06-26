@@ -7,29 +7,29 @@
 > Apresente a divisão de papéis entre os membros do grupo em cada sprint. O desejável é que, em cada sprint, o aluno assuma papéis diferentes na disciplina. Siga o modelo do exemplo abaixo:
 
 ### Sprint 1
-- _Scrum master_: AlunaX
-- Protótipos: AlunoY
-- Testes: AlunoK
-- Documentação: AlunaZ
+- _Scrum master_: João e Rafael
+- Protótipos: Izhak
+- Testes: Luiz
+- Documentação: Giovana
 
 ### Sprint 2
-- _Scrum master_: AlunaY
-- Desenvolvedor _front-end_: AlunoX
-- Desenvolvedor _back-end_: AlunoK
-- Testes: AlunaZ
+- _Scrum master_: Luiz e Izhak
+- Desenvolvedor _front-end_: Giovana
+- Desenvolvedor _back-end_: Rafael
+- Testes: João
 
 ## Quadro de tarefas
 
-> Apresente a divisão de tarefas entre os membros do grupo e o acompanhamento da execução, conforme exemplo abaixo.
 
 Atualizado em: 09/01/2005
 
 | Responsável   | Tarefa/Requisito | Iniciado em    | Prazo      | Status | Terminado em    |
 | :----         |    :----         |      :----:    | :----:     | :----: | :----:          |
-| AlunaX        | Home-Page        | 01/01/2005     | 07/01/2005 | ✔️    | 05/01/2005      |
-| AlunaZ        | CSS Unificado    | 03/01/2005     | 10/01/2005 | 📝    |                 |
-| AlunoY        | Página de login  | 01/01/2005     | 07/01/2005 | ⌛     |                 |
-| AlunoK        | Script de login  |                | 12/01/2005 | ❌    |       |
+| Giovana       | Documentação e product design    | 09/04/2026     | 14/04/2026 | ✔️    | 14/04/2026      |
+| Izhak         | Product design e wireframe   | 09/04/2026     | 14/04/2026 | ✔️    | 14/04/2026       |
+| Luiz          | Product discovery e metodologia     | 09/04/2026     | 14/04/2026 | ✔️     | 14/04/2026       |
+| João          | Contexto e metodologia       | 09/04/2026     | 14/04/2026 | ✔️    | 14/04/2026       |
+| Rafael        | Metodologia | 09/04/2026     | 14/04/2026 | ✔️    | 14/04/2026       |
 
 Legenda:
 - ✔️: terminado
@@ -39,14 +39,13 @@ Legenda:
 
 ## Ferramentas
 
-> Liste quais ferramentas foram empregadas no desenvolvimento do  projeto, justificando a escolha de cada uma delas. Use o formato abaixo como exemplo.
-
 As ferramentas empregadas no projeto são:
 
-- Editor de código.
-- Ferramentas de diagramação.
-- Frameworks 
-- Outras ferramentas externas
+- Canva: criação de apresentações https://canva.link/vdmi9bbd7uricvt
+- Miro: organização de ideias https://miro.com/
+- GitHub Classroom: gernciamneto do projeto https://github.com/ICEI-PUCMinas-PSG-SI-TI/2016-1-tiaw-g9-temporeal.git
+- Figma: criação de protótipos e wireframes https://www.figma.com/
+- Discord: meio de comunicação da equipe
 
 
 ## Links Úteis
