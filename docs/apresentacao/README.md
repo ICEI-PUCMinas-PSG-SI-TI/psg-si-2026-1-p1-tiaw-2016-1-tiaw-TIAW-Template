@@ -19,6 +19,15 @@
 
 Coloque aqui os slides da apresentação
 
+![slide1](../images/slide1.png)
+![slide2](../images/slide2.png)
+![slide3](../images/slide3.png)
+![slide4](../images/slide4.png)
+![slide5](../images/slide5.png)
+![slide6](../images/slide6.png)
+![slide7](../images/slide7.png)
+
+
 ## Vídeo
 
 No caso de apresentação gravada, insira aqui o link do vídeo de apresentação.
