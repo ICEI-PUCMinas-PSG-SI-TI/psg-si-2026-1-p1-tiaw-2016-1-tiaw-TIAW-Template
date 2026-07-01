@@ -1,49 +1,233 @@
-# Projeto da Solução
+# Solução Implementada #
 
-<span style="color:red">Pré-requisitos: <a href="4-Gestão-Configuração.md"> Ambiente e Ferramentas de Trabalho</a></span>
+## Login de Usuário ##
 
-## Tecnologias Utilizadas
+Descrição: Permite que o estudante acesse sua conta de forma segura e tenha acesso às suas informações personalizadas.
 
-> Descreva aqui qual(is) tecnologias você vai usar para resolver o seu
-> problema, ou seja, implementar a sua solução. Liste todas as
-> tecnologias envolvidas, linguagens a serem utilizadas, serviços web,
-> frameworks, bibliotecas, IDEs de desenvolvimento, e ferramentas.
-> Apresente também uma figura explicando como as tecnologias estão
-> relacionadas ou como uma interação do usuário com o sistema vai ser
-> conduzida, por onde ela passa até retornar uma resposta ao usuário.
-> 
-> Inclua os diagramas de User Flow, esboços criados pelo grupo
-> (stoyboards), além dos protótipos de telas (wireframes). Descreva cada
-> item textualmente comentando e complementando o que está apresentado
-> nas imagens.
+Estrutura de Dados Associada
+{
+  "id": 1,
+  "nome": "João Silva",
+  "email": "joao@email.com",
+  "senha": "********"
+}
+
+Como Utilizar
+1. Acessar a tela de Login.
+2. Informar e-mail e senha.
+3. Clicar em “Entrar”.
+
+⸻
+
+## Monitoramento de Tempo ##
+
+Descrição: Registra e acompanha o tempo dedicado aos estudos, permitindo ao usuário visualizar sua produtividade.
+
+Estrutura de Dados Associada
+{
+  "usuarioId": 1,
+  "data": "2025-06-30",
+  "tempoEstudo": "02:45:00"
+}
+
+Como Utilizar
+1. Iniciar uma sessão de estudo.
+2. O sistema registra o tempo automaticamente.
+3. Visualizar os dados no Dashboard.
+
+⸻
+
+## Gerenciamento de tarefas ##
+Descrição: Permite criar, editar e excluir tarefas acadêmicas.
+
+Estrutura de Dados Associada
+{
+  "id": 101,
+  "titulo": "Estudar Banco de Dados",
+  "descricao": "Revisar conteúdos para prova",
+  "status": "Pendente"
+}
+
+Como Utilizar
+1. Acessar “Gerenciamento de Tarefas”.
+2. Clicar em “Nova Tarefa”.
+3. Preencher os dados.
+4. Salvar.
+
+⸻
+
+## Agenda de Tarefas ##
+
+Descrição: Organiza atividades por datas e horários.
+
+Estrutura de Dados Associada
+{
+  "id": 1,
+  "titulo": "Entrega do Trabalho",
+  "data": "2025-07-10",
+  "hora": "20:00"
+}
+
+Como Utilizar
+1. Selecionar uma data.
+2. Adicionar compromisso.
+3. Consultar eventos futuros.
+
+⸻
+
+## Relatório de Produtividade ##
+
+Descrição: Apresenta estatísticas e indicadores de desempenho do usuário.
+
+Estrutura de Dados Associada
+{
+  "usuarioId": 1,
+  "horasEstudadas": 25,
+  "tarefasConcluidas": 12,
+  "produtividade": "85%"
+}
+
+Como Utilizar
+1. Acessar “Relatórios”.
+2. Selecionar período.
+3. Visualizar gráficos e indicadores.
+
+⸻
+
+## Temporizador Pomodoro ##
+
+Descrição: Auxilia na concentração utilizando ciclos de estudo e descanso.
+
+Estrutura de Dados Associada
+{
+  "tempoFoco": 25,
+  "tempoDescanso": 5,
+  "ciclos": 4
+}
+
+Como Utilizar
+1. Iniciar o temporizador.
+2. Estudar durante o período de foco.
+3. Realizar pausas programadas.
+
+⸻
+
+## Visualização de Notícias ##
+
+Descrição: Exibe notícias relacionadas à educação, tecnologia e produtividade.
+
+Estrutura de Dados Associada
+{
+  "titulo": "Novas Tecnologias na Educação",
+  "categoria": "Educação",
+  "data": "2025-06-30"
+}
+
+Como Utilizar
+1. Acessar a aba Notícias.
+2. Selecionar uma notícia.
+3. Ler o conteúdo disponível.
+
+⸻
+
+## Alertas Inteligentes ##
+
+Descrição: Envia lembretes sobre tarefas pendentes e metas de estudo.
+
+Estrutura de Dados Associada
+{
+  "id": 1,
+  "mensagem": "Você possui uma tarefa para hoje.",
+  "tipo": "Lembrete"
+}
+
+Como Utilizar
+1. Ativar notificações.
+2. Receber alertas automáticos do sistema.
+
+⸻
+
+## Perfil do Usuário ##
+
+Descrição: Permite visualizar e editar informações pessoais.
+
+Estrutura de Dados Associada
+{
+  "id": 1,
+  "nome": "João Silva",
+  "email": "joao@email.com",
+}
+
+Como Utilizar
+1. Acessar o Perfil.
+2. Atualizar informações.
+3. Salvar alterações.
+
+⸻
+
+## ESTRUTURAS DE DADOS DA SOLUÇÃO ##
+
+### Usuário ###
+
+Armazena informações de identificação e acesso ao sistema.
+{
+  "id": 1,
+  "nome": "João Silva",
+  "email": "joao@email.com"
+}
+
+### Tarefa ###
+
+Armazena as atividades cadastradas pelo estudante.
+{
+  "id": 101,
+  "titulo": "Trabalho de Engenharia de Software",
+  "status": "Em andamento"
+}
+
+### Sessão de Estudo ###
+
+Registra o tempo dedicado aos estudos.
+{
+  "usuarioId": 1,
+  "tempo": "02:30:00",
+  "data": "2025-06-30"
+}
+
+### Relatório ###
+
+Armazena dados consolidados de produtividade.
+{
+  "horasEstudadas": 30,
+  "tarefasConcluidas": 15
+}
+
+### Alerta ###
+
+Armazena notificações e lembretes do sistema.
+{
+  "id": 1,
+  "mensagem": "Você possui atividades pendentes."
+}
+
+## Tecnologias Utilizadas ##
+
+Durante a realização das atividades solicitadas, as seguintes ferramentas foram utilizadas:
+| Tecnologia |  Informação |
+| :----      |    :----:   | 
+| HTML | Estruturas das páginas |
+| CSS | Estilização e layout |
+| JavaScript | Lógica e interatividade |
+| JSON | Organizar os dados |
+| Local Storage | Persistência dos dados |
+
 
 ## Arquitetura da solução
 
-> Inclua um diagrama da solução e descreva os módulos e as tecnologias
-> que fazem parte da solução. Discorra sobre o diagrama.
+![WhatsApp Image 2026-04-14 at 22 25 58](https://github.com/user-attachments/assets/1150647a-509b-42aa-9933-17b5ea843e3a)
 
-A imagem a seguir ilustra a o fluxo do usuário em nossa solução. Assim
-que o usuário entra na plataforma, ele é apresentado à tela inicial
-(Tela 1) onde ele é confrontado com as opões de editar seu perfil ou
-então visualizar sua galeria.
 
-Caso ele opte por seguir pelo primeiro caminho (Editar Perfil), ele é
-redirecionado para a tela de edição de perfil (Tela 2), onde pode
-atualizar seus dados cadastrais. Nessa tela, o usuário também pode
-escolher para editar sua foto de perfil. Ao selecionar essa opção, ele é
-redirecionado para a Tela 3, onde ele a imagem expandida do perfil do
-usuário é mostrado. Ao selecionar a opção para atualizar a imagem, uma
-nova janela abre pedindo para o usuário fazer o upload da nova foto.
-Assim que o processo termina um pop-up exibe o status para o usuário
-(Tela 4) e o usuário é redirecionado para a Tela 2.
 
-Caso o usuário opte seguir pelo segundo caminho (Visualizar Galeria) ele
-é redirecionado para a Tela 5 com todas as fotos que o usuário possui. O
-usuário pode clicar em um post qualquer para visualizar os detalhes do
-post (Tela 6). Nessa tela, ele pode então escolher editar o post, sendo
-redirecionado para a Tela 7. Ao editar as informações, o usuário pode
-escolher salvar ou deletar o post. Em ambos os casos o status é
-notificado para o usuário (Tela 8) e em seguida ele é redirecionado
-para a Tela 2.
 
-![Exemplo de UserFlow](images/userflow.jpg)
+
+
